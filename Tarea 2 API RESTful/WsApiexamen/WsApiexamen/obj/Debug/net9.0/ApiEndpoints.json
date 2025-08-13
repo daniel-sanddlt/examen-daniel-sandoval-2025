@@ -1,0 +1,96 @@
+[
+  {
+    "ContainingType": "WsApiexamen.Controllers.ExamenController",
+    "Method": "Actualizar",
+    "RelativePath": "api/Examen/ActualizarExamen",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "req",
+        "Type": "WsApiexamen.Contracts.ActualizarExamenRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "WsApiexamen.Contracts.OperationResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "WsApiexamen.Controllers.ExamenController",
+    "Method": "Agregar",
+    "RelativePath": "api/Examen/AgregarExamen",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "req",
+        "Type": "WsApiexamen.Contracts.AgregarExamenRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "WsApiexamen.Contracts.OperationResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "WsApiexamen.Controllers.ExamenController",
+    "Method": "Consultar",
+    "RelativePath": "api/Examen/ConsultarExamen",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "req",
+        "Type": "WsApiexamen.Contracts.ConsultarExamenRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "WsApiexamen.Controllers.ExamenController",
+    "Method": "Eliminar",
+    "RelativePath": "api/Examen/EliminarExamen/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "WsApiexamen.Contracts.OperationResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  }
+]

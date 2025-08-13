@@ -1,0 +1,53 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\lenovo\\Downloads\\Examen - Daniel Sandoval de la Torre\\Tarea 2 API RESTful\\WsApiexamen\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2A2A7172-B756-4BF2-887B-D32701F3E27A}|WsApiexamen\\WsApiexamen.csproj|c:\\users\\lenovo\\downloads\\examen - daniel sandoval de la torre\\tarea 2 api restful\\wsapiexamen\\wsapiexamen\\services\\examenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A2A7172-B756-4BF2-887B-D32701F3E27A}|WsApiexamen\\WsApiexamen.csproj|solutionrelative:wsapiexamen\\services\\examenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A2A7172-B756-4BF2-887B-D32701F3E27A}|WsApiexamen\\WsApiexamen.csproj|c:\\users\\lenovo\\downloads\\examen - daniel sandoval de la torre\\tarea 2 api restful\\wsapiexamen\\wsapiexamen\\models\\examen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A2A7172-B756-4BF2-887B-D32701F3E27A}|WsApiexamen\\WsApiexamen.csproj|solutionrelative:wsapiexamen\\models\\examen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Examen.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\Downloads\\Examen - Daniel Sandoval de la Torre\\Tarea 2 API RESTful\\WsApiexamen\\WsApiexamen\\Models\\Examen.cs",
+              "RelativeDocumentMoniker": "WsApiexamen\\Models\\Examen.cs",
+              "ToolTip": "C:\\Users\\lenovo\\Downloads\\Examen - Daniel Sandoval de la Torre\\Tarea 2 API RESTful\\WsApiexamen\\WsApiexamen\\Models\\Examen.cs",
+              "RelativeToolTip": "WsApiexamen\\Models\\Examen.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-13T19:48:26.574Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ExamenService.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\Downloads\\Examen - Daniel Sandoval de la Torre\\Tarea 2 API RESTful\\WsApiexamen\\WsApiexamen\\Services\\ExamenService.cs",
+              "RelativeDocumentMoniker": "WsApiexamen\\Services\\ExamenService.cs",
+              "ToolTip": "C:\\Users\\lenovo\\Downloads\\Examen - Daniel Sandoval de la Torre\\Tarea 2 API RESTful\\WsApiexamen\\WsApiexamen\\Services\\ExamenService.cs",
+              "RelativeToolTip": "WsApiexamen\\Services\\ExamenService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-13T19:47:44.749Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

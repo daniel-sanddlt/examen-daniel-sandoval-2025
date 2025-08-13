@@ -1,0 +1,12 @@
+C:\Users\lenovo\Downloads\Examen - Daniel Sandoval de la Torre\Tarea 3 DLL\ApiExamen\bin\Debug\net9.0\apiexamen.deps.json
+C:\Users\lenovo\Downloads\Examen - Daniel Sandoval de la Torre\Tarea 3 DLL\ApiExamen\bin\Debug\net9.0\apiexamen.dll
+C:\Users\lenovo\Downloads\Examen - Daniel Sandoval de la Torre\Tarea 3 DLL\ApiExamen\bin\Debug\net9.0\apiexamen.pdb
+C:\Users\lenovo\Downloads\Examen - Daniel Sandoval de la Torre\Tarea 3 DLL\ApiExamen\obj\Debug\net9.0\ApiExamen.csproj.AssemblyReference.cache
+C:\Users\lenovo\Downloads\Examen - Daniel Sandoval de la Torre\Tarea 3 DLL\ApiExamen\obj\Debug\net9.0\ApiExamen.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\lenovo\Downloads\Examen - Daniel Sandoval de la Torre\Tarea 3 DLL\ApiExamen\obj\Debug\net9.0\ApiExamen.AssemblyInfoInputs.cache
+C:\Users\lenovo\Downloads\Examen - Daniel Sandoval de la Torre\Tarea 3 DLL\ApiExamen\obj\Debug\net9.0\ApiExamen.AssemblyInfo.cs
+C:\Users\lenovo\Downloads\Examen - Daniel Sandoval de la Torre\Tarea 3 DLL\ApiExamen\obj\Debug\net9.0\ApiExamen.csproj.CoreCompileInputs.cache
+C:\Users\lenovo\Downloads\Examen - Daniel Sandoval de la Torre\Tarea 3 DLL\ApiExamen\obj\Debug\net9.0\apiexamen.dll
+C:\Users\lenovo\Downloads\Examen - Daniel Sandoval de la Torre\Tarea 3 DLL\ApiExamen\obj\Debug\net9.0\refint\apiexamen.dll
+C:\Users\lenovo\Downloads\Examen - Daniel Sandoval de la Torre\Tarea 3 DLL\ApiExamen\obj\Debug\net9.0\apiexamen.pdb
+C:\Users\lenovo\Downloads\Examen - Daniel Sandoval de la Torre\Tarea 3 DLL\ApiExamen\obj\Debug\net9.0\ref\apiexamen.dll
